@@ -1,0 +1,7 @@
+# testing frameworks
+pytest
+pytest-coverage
+
+# static checks
+flake8
+black
